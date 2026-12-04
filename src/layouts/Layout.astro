@@ -3,7 +3,7 @@ import '@fontsource-variable/dm-sans';
 import '@fontsource-variable/newsreader';
 import '../styles/site.css';
 import { copy } from '../lib/copy';
-import { appPath, blogPath, brand, defaultLanguage, homePath, languageNames, languages, type Language, type LanguageLinks } from '../lib/site';
+import { appPath, blogPath, brand, defaultLanguage, homePath, languageNames, languages, multimediaPath, type Language, type LanguageLinks } from '../lib/site';
 
 interface Props {
   lang: Language;
@@ -21,6 +21,7 @@ interface Props {
 const { lang, title, description, path, alternates, section, image = '/images/hero.webp',
   imageAlt, indexable = true, article } = Astro.props;
 const t = copy[lang];
+const multimediaUrl = multimediaPath(lang);
 const pageTitle = title === brand ? brand : `${title} | ${brand}`;
 const site = Astro.site;
 const canonical = site ? new URL(path, site) : undefined;
@@ -85,6 +86,7 @@ const articleData = article && canonical && openGraphImage ? {
           <a href={blogPath(lang)} aria-current={section === 'blog' ? path === blogPath(lang) ? 'page' : 'location' : undefined}>{t.blog}</a>
           <a href={appPath(lang)} aria-current={section === 'app' ? 'page' : undefined}
             data-umami-event={section !== 'app' ? 'app-page-click' : undefined} data-umami-event-language={lang}>{t.app}</a>
+          <a href={multimediaUrl} aria-current={path === multimediaUrl ? 'page' : undefined}>{t.multimedia}</a>
         </nav>
         <details class="language">
           <summary aria-label={t.language}>

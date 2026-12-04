@@ -4,6 +4,7 @@ export const copy = {
   ko: {
     blog: "블로그",
     app: "앱 소개",
+    multimedia: "멀티미디어",
     nav: "주 메뉴",
     skip: "본문 바로가기",
     language: "언어 선택",
@@ -50,6 +51,7 @@ export const copy = {
   en: {
     blog: "Blog",
     app: "About the app",
+    multimedia: "Multimedia",
     nav: "Main navigation",
     skip: "Skip to content",
     language: "Choose language",
@@ -96,6 +98,7 @@ export const copy = {
   de: {
     blog: "Blog",
     app: "Über die App",
+    multimedia: "Multimedia",
     nav: "Hauptnavigation",
     skip: "Zum Inhalt",
     language: "Sprache auswählen",
@@ -142,6 +145,7 @@ export const copy = {
   es: {
     blog: "Blog",
     app: "Sobre la app",
+    multimedia: "Multimedia",
     nav: "Navegación principal",
     skip: "Ir al contenido",
     language: "Elegir idioma",
@@ -188,6 +192,7 @@ export const copy = {
   fr: {
     blog: "Blog",
     app: "L’application",
+    multimedia: "Multimédia",
     nav: "Navigation principale",
     skip: "Aller au contenu",
     language: "Choisir la langue",
@@ -234,6 +239,7 @@ export const copy = {
   ja: {
     blog: "ブログ",
     app: "アプリ紹介",
+    multimedia: "マルチメディア",
     nav: "メインメニュー",
     skip: "本文へ移動",
     language: "言語を選択",

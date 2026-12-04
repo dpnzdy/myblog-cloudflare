@@ -200,6 +200,7 @@ figcaption { color: var(--muted); font-size: .84rem; margin-top: 7px; }
 
 @media (max-width: 930px) {
   .wrap, .article-wrap, .product { width: min(100% - 54px, 1168px); }
+  .site-bar { column-gap: 24px; }
   .article-wrap, .product { max-width: 920px; }
   .home-hero { gap: 25px; }
   .post-grid { gap: 14px; }
