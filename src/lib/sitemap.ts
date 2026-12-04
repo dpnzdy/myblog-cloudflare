@@ -1,5 +1,5 @@
 import { publishedPosts } from './posts';
-import { appPath, articlePath, blogPath, homePath, languages, topicPath } from './site';
+import { appPath, articlePath, blogPath, homePath, languages, multimediaPath, topicPath } from './site';
 
 export async function sitemapEntries(site: URL | undefined) {
   if (!site || __BLOCK_INDEXING__) return [];
@@ -9,6 +9,7 @@ export async function sitemapEntries(site: URL | undefined) {
   for (const lang of languages) {
     for (const path of [homePath(lang), blogPath(lang), appPath(lang)]) paths.set(path, undefined);
   }
+  paths.set(multimediaPath, undefined);
   for (const { data } of posts) {
     paths.set(topicPath(data.lang, data.category), undefined);
     paths.set(articlePath(data.lang, data.slug), (data.updated ?? data.published).toISOString().slice(0, 10));
