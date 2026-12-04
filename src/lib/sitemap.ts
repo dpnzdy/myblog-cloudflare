@@ -7,9 +7,8 @@ export async function sitemapEntries(site: URL | undefined) {
   const posts = await publishedPosts();
   const paths = new Map<string, string | undefined>();
   for (const lang of languages) {
-    for (const path of [homePath(lang), blogPath(lang), appPath(lang)]) paths.set(path, undefined);
+    for (const path of [homePath(lang), blogPath(lang), appPath(lang), multimediaPath(lang)]) paths.set(path, undefined);
   }
-  paths.set(multimediaPath, undefined);
   for (const { data } of posts) {
     paths.set(topicPath(data.lang, data.category), undefined);
     paths.set(articlePath(data.lang, data.slug), (data.updated ?? data.published).toISOString().slice(0, 10));

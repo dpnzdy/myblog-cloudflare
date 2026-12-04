@@ -15,7 +15,7 @@ export const guidePath = (lang: Language) => `${productSite}/${lang}/guide.html`
 export const homePath = (lang: Language) => `/${lang}/`;
 export const blogPath = (lang: Language) => `/${lang}/blog/`;
 export const appPath = (lang: Language) => `/${lang}/app/`;
-export const multimediaPath = '/ko/app/multimedia/';
+export const multimediaPath = (lang: Language) => `${appPath(lang)}multimedia/`;
 export const articlePath = (lang: Language, slug: string) => `${blogPath(lang)}${slug}/`;
 export const topicPath = (lang: Language, topic: Category) => `${blogPath(lang)}topic/${topic}/`;
 
