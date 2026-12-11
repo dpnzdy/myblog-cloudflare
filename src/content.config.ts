@@ -20,7 +20,7 @@ const blog = defineCollection({
     published: z.coerce.date(),
     updated: z.coerce.date().optional(),
     minutes: z.number().int().positive(),
-    image: z.enum(['rtf', 'offline', 'editor', 'password', 'multimedia', 'privacy']),
+    image: z.enum(['rtf', 'offline', 'editor', 'password', 'multimedia', 'privacy', 'android']),
     imageAlt: z.string().min(1),
     showApp: z.boolean().default(false),
     draft: z.boolean().default(false),

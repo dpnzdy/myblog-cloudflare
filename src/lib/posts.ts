@@ -43,4 +43,5 @@ export const postImages = {
   password: { path: '/images/password.webp', width: 960, height: 640 },
   multimedia: { path: '/images/multimedia.webp', width: 960, height: 640 },
   privacy: { path: '/images/privacy.webp', width: 960, height: 640 },
+  android: { path: '/images/android/overview.webp', width: 941, height: 1672 },
 };
