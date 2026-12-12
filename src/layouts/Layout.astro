@@ -3,7 +3,7 @@ import '@fontsource-variable/dm-sans';
 import '@fontsource-variable/newsreader';
 import '../styles/site.css';
 import { copy } from '../lib/copy';
-import { appPath, blogPath, brand, defaultLanguage, homePath, languageNames, languages, multimediaPath, type Language, type LanguageLinks } from '../lib/site';
+import { appIcon, appPath, blogPath, brand, defaultLanguage, homePath, languageNames, languages, multimediaPath, type Language, type LanguageLinks } from '../lib/site';
 
 interface Props {
   lang: Language;
@@ -49,7 +49,7 @@ const articleData = article && canonical && openGraphImage ? {
     <meta name="theme-color" content="#fbf8f2" />
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
-    <link rel="icon" type="image/webp" href="/images/app-icon.webp" />
+    <link rel="icon" type="image/webp" href={appIcon} />
     {noIndex && <meta name="robots" content="noindex, follow" />}
     {!noIndex && path === homePath(lang) && Object.entries(__SEARCH_VERIFICATION__).map(([name, content]) =>
       content && <meta {name} {content} />
@@ -79,7 +79,7 @@ const articleData = article && canonical && openGraphImage ? {
     <header class="site-header">
       <div class="wrap site-bar">
         <a class="brand" href={homePath(lang)}>
-          <img src="/images/app-icon.webp" width="35" height="35" alt="" />
+          <img src={appIcon} width="35" height="35" alt="" />
           <span>{brand}</span>
         </a>
         <nav class="site-nav" aria-label={t.nav}>
@@ -112,7 +112,7 @@ const articleData = article && canonical && openGraphImage ? {
       <div class="wrap footer-inner">
         <div>
           <a class="brand" href={homePath(lang)}>
-            <img src="/images/app-icon.webp" width="29" height="29" alt="" />
+            <img src={appIcon} width="29" height="29" alt="" />
             <span>{brand}</span>
           </a>
           <p>{t.footer}</p>

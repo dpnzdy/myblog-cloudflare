@@ -2,7 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import { copy } from '../../lib/copy';
 import { multimediaCopy } from '../../lib/multimedia-copy';
-import { allLanguages, appPath, brand, guidePath, languageNames, languages, multimediaPath, store } from '../../lib/site';
+import { allLanguages, appIcon, appPath, brand, guidePath, languageNames, languages, multimediaPath, store } from '../../lib/site';
 
 export function getStaticPaths() {
   return languages.map((lang) => ({ params: { lang } }));
@@ -18,7 +18,7 @@ const appLanguages = { ko: '앱 표시 언어', en: 'App interface languages', d
   section="app" image={screenshot.src} imageAlt={t.appScreenshotAlt}>
   <div class="wrap product">
     <header class="product-header">
-      <img src="/images/app-icon.webp" width="58" height="58" alt="" />
+      <img src={appIcon} width="58" height="58" alt="" />
       <span class="category-label">{brand}</span>
       <h1>{t.appHeading}</h1>
       <p>{t.appIntro}</p>

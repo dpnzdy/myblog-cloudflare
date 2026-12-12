@@ -6,6 +6,7 @@ export const categories = ['windows-editing', 'offline-privacy', 'note-workflows
 export type Category = (typeof categories)[number];
 
 export const brand = 'ZinniaShark Note';
+export const appIcon = '/images/app-icon.webp?v=2';
 export const store = {
   free: 'https://apps.microsoft.com/detail/9NKD9SB9HXMM',
   pro: 'https://apps.microsoft.com/detail/9PFRH9QLST85',
