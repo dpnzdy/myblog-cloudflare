@@ -34,6 +34,6 @@ Legen Sie für ein Tagebuch oder vertrauliche Arbeitsnotizen ein Dokumentpasswor
 
 ## Das erste Dokument kostenlos erstellen
 
-**ZinniaShark Note Free** ist im Microsoft Store erhältlich. Pro Dokument können Sie bis zu 500 Blöcke auf oberster Ebene und 15 Medienelemente hinzufügen. Probieren Sie es mit einer kurzen Notiz und einem Foto aus. [Kostenlos im Microsoft Store herunterladen](https://apps.microsoft.com/detail/9NKD9SB9HXMM) · [Über die App](/de/app/)
+**ZinniaShark Note Free** ist im Microsoft Store erhältlich. Pro Dokument können Sie bis zu 500 Blöcke auf oberster Ebene und 15 Medienelemente hinzufügen. Probieren Sie es mit einer kurzen Notiz und einem Foto aus. <a href="https://apps.microsoft.com/detail/9NKD9SB9HXMM" data-umami-event="store-click" data-umami-event-store="microsoft-store" data-umami-event-edition="free" data-umami-event-language="de">Kostenlos im Microsoft Store herunterladen</a> · [Über die App](/de/app/)
 
 Dieser Artikel ist eine bearbeitete Fassung des koreanischen Beitrags. [Originalbeitrag auf Naver Blog](https://blog.naver.com/woochikim/224504656087)

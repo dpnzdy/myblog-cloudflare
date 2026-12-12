@@ -34,6 +34,6 @@ showApp: true
 
 ## 무료 버전으로 첫 문서를 만들어 보세요
 
-**ZinniaShark Note Free**는 Microsoft Store에서 받을 수 있습니다. 문서당 최상위 블록 500개와 미디어 15개까지 추가할 수 있습니다. 첫 문서는 짧은 글과 사진 한 장으로 시작해 보세요. [Microsoft Store에서 무료 다운로드](https://apps.microsoft.com/detail/9NKD9SB9HXMM) · [앱 소개](/ko/app/)
+**ZinniaShark Note Free**는 Microsoft Store에서 받을 수 있습니다. 문서당 최상위 블록 500개와 미디어 15개까지 추가할 수 있습니다. 첫 문서는 짧은 글과 사진 한 장으로 시작해 보세요. <a href="https://apps.microsoft.com/detail/9NKD9SB9HXMM" data-umami-event="store-click" data-umami-event-store="microsoft-store" data-umami-event-edition="free" data-umami-event-language="ko">Microsoft Store에서 무료 다운로드</a> · [앱 소개](/ko/app/)
 
 네이버 블로그에 처음 올린 글을 프로젝트 블로그에 맞게 다듬었습니다. [네이버 블로그 원문](https://blog.naver.com/woochikim/224504656087)

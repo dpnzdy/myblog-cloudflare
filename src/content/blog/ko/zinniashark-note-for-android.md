@@ -41,7 +41,7 @@ imageAlt: "안드로이드용 ZinniaShark Note 소개 이미지. 휴대폰 화�
 
 새 노트에 제목을 붙이고 사진 한 장이나 좋아하는 곡 한 곡을 넣어 보세요. 나중에 노트를 열면 짧게 적어 둔 기록과 그날의 사진이나 음악을 한곳에서 다시 만날 수 있습니다.
 
-[Google Play에서 안드로이드용 ZinniaShark Note 받기](https://play.google.com/store/apps/details?id=com.zinniashark.note)
+<a href="https://play.google.com/store/apps/details?id=com.zinniashark.note" data-umami-event="store-click" data-umami-event-store="google-play" data-umami-event-language="ko">Google Play에서 안드로이드용 ZinniaShark Note 받기</a>
 
 <figure>
   <img src="/images/android/editor.webp" width="941" height="1672" loading="lazy" decoding="async" alt="글, 영상 미리보기, 오디오 재생 버튼을 함께 보여 주는 ZinniaShark Note의 안드로이드 화면 두 개." />

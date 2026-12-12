@@ -41,7 +41,7 @@ Guarda tu diario personal o un borrador privado en el almacenamiento local de tu
 
 Crea una nota, ponle un título y añade una foto o una canción. Cuando vuelvas a abrirla, encontrarás en el mismo sitio lo que escribiste y los recuerdos que lo acompañan.
 
-[Descarga ZinniaShark Note para Android en Google Play](https://play.google.com/store/apps/details?id=com.zinniashark.note)
+<a href="https://play.google.com/store/apps/details?id=com.zinniashark.note" data-umami-event="store-click" data-umami-event-store="google-play" data-umami-event-language="es">Descarga ZinniaShark Note para Android en Google Play</a>
 
 <figure>
   <img src="/images/android/editor.webp" width="941" height="1672" loading="lazy" decoding="async" alt="Dos pantallas de Android muestran documentos con texto con formato, vistas previas de vídeo y controles de audio." />

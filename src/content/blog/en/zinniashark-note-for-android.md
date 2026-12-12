@@ -41,7 +41,7 @@ Save a personal journal or a private draft to local storage on your Android devi
 
 Create a note, give it a title, and add one photo or song. The next time you open it, the details you wrote and the media that go with them are in the same place.
 
-[Get ZinniaShark Note for Android on Google Play](https://play.google.com/store/apps/details?id=com.zinniashark.note)
+<a href="https://play.google.com/store/apps/details?id=com.zinniashark.note" data-umami-event="store-click" data-umami-event-store="google-play" data-umami-event-language="en">Get ZinniaShark Note for Android on Google Play</a>
 
 <figure>
   <img src="/images/android/editor.webp" width="941" height="1672" loading="lazy" decoding="async" alt="Two Android screens show ZinniaShark Note documents combining formatted text, video previews, and audio controls." />

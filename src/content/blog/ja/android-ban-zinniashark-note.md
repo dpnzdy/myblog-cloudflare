@@ -41,7 +41,7 @@ imageAlt: "Androidスマートフォンで表示したZinniaShark Noteの文書�
 
 新しいノートにタイトルを付けて、写真を一枚か、好きな曲を一曲加えてみてください。次に開いたとき、書き留めた言葉と、その日の写真や音楽を一緒に振り返れます。
 
-[Google PlayでAndroid版 ZinniaShark Noteを入手する](https://play.google.com/store/apps/details?id=com.zinniashark.note)
+<a href="https://play.google.com/store/apps/details?id=com.zinniashark.note" data-umami-event="store-click" data-umami-event-store="google-play" data-umami-event-language="ja">Google PlayでAndroid版 ZinniaShark Noteを入手する</a>
 
 <figure>
   <img src="/images/android/editor.webp" width="941" height="1672" loading="lazy" decoding="async" alt="書式付きの文章、動画のプレビュー、音声の再生ボタンを備えた文書を表示する2台のAndroid端末。" />

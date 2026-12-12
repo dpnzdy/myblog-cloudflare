@@ -46,9 +46,9 @@ const appLanguages = { ko: '앱 표시 언어', en: 'App interface languages', d
       <div class="section-heading"><h2 id="editions-title">{t.editions}</h2></div>
       <div class="edition-grid">
         <article><h3>Free</h3><p>{t.freeText}</p><a class="button" href={store.free} data-umami-event="store-click"
-          data-umami-event-edition="free" data-umami-event-language={lang}>{t.free}</a></article>
+          data-umami-event-store="microsoft-store" data-umami-event-edition="free" data-umami-event-language={lang}>{t.free}</a></article>
         <article><h3>Pro</h3><p>{t.proText}</p><a class="button button-outline" href={store.pro} data-umami-event="store-click"
-          data-umami-event-edition="pro" data-umami-event-language={lang}>{t.pro}</a></article>
+          data-umami-event-store="microsoft-store" data-umami-event-edition="pro" data-umami-event-language={lang}>{t.pro}</a></article>
       </div>
       <dl class="app-specs">
         <div><dt>{t.system}</dt><dd>{t.systemText}</dd></div>

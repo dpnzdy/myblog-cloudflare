@@ -34,6 +34,6 @@ Set a password on a journal or sensitive work document. After saving a protected
 
 ## Try your first document for free
 
-**ZinniaShark Note Free** is available from the Microsoft Store and supports up to 500 top-level blocks and 15 media items per document. Try making a short note with a photo to see how it all fits together. [Download Free from the Microsoft Store](https://apps.microsoft.com/detail/9NKD9SB9HXMM) · [About the App](/en/app/)
+**ZinniaShark Note Free** is available from the Microsoft Store and supports up to 500 top-level blocks and 15 media items per document. Try making a short note with a photo to see how it all fits together. <a href="https://apps.microsoft.com/detail/9NKD9SB9HXMM" data-umami-event="store-click" data-umami-event-store="microsoft-store" data-umami-event-edition="free" data-umami-event-language="en">Download Free from the Microsoft Store</a> · [About the App](/en/app/)
 
 This article is adapted from the original Korean post. [Original Post on Naver Blog](https://blog.naver.com/woochikim/224504656087)

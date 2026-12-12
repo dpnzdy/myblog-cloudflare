@@ -41,7 +41,7 @@ Speichern Sie ein persönliches Tagebuch oder einen privaten Entwurf lokal auf I
 
 Erstellen Sie eine Notiz, geben Sie ihr einen Titel und fügen Sie ein Foto oder ein Lied hinzu. Wenn Sie die Notiz später öffnen, finden Sie Ihre Erinnerungen und die dazugehörigen Medien am selben Ort.
 
-[ZinniaShark Note für Android bei Google Play herunterladen](https://play.google.com/store/apps/details?id=com.zinniashark.note)
+<a href="https://play.google.com/store/apps/details?id=com.zinniashark.note" data-umami-event="store-click" data-umami-event-store="google-play" data-umami-event-language="de">ZinniaShark Note für Android bei Google Play herunterladen</a>
 
 <figure>
   <img src="/images/android/editor.webp" width="941" height="1672" loading="lazy" decoding="async" alt="Zwei Android-Bildschirme zeigen Dokumente mit formatiertem Text, Videovorschauen und Audio-Steuerelementen." />

@@ -34,6 +34,6 @@ Asigna una contraseña a un diario o a un documento de trabajo confidencial. Des
 
 ## Prueba a crear tu primer documento gratis
 
-**ZinniaShark Note Free** está disponible en Microsoft Store y admite hasta 500 bloques de nivel superior y 15 elementos multimedia por documento. Empieza con una nota breve y una foto. [Descarga gratuita en Microsoft Store](https://apps.microsoft.com/detail/9NKD9SB9HXMM) · [Sobre la app](/es/app/)
+**ZinniaShark Note Free** está disponible en Microsoft Store y admite hasta 500 bloques de nivel superior y 15 elementos multimedia por documento. Empieza con una nota breve y una foto. <a href="https://apps.microsoft.com/detail/9NKD9SB9HXMM" data-umami-event="store-click" data-umami-event-store="microsoft-store" data-umami-event-edition="free" data-umami-event-language="es">Descarga gratuita en Microsoft Store</a> · [Sobre la app](/es/app/)
 
 Este artículo es una adaptación del texto original en coreano. [Publicación original en Naver Blog](https://blog.naver.com/woochikim/224504656087)

@@ -41,7 +41,7 @@ Enregistrez votre journal personnel ou un brouillon privé dans le stockage loca
 
 Créez une note, donnez-lui un titre et ajoutez une photo ou une chanson. La prochaine fois que vous l’ouvrirez, vous retrouverez au même endroit ce que vous avez écrit et les souvenirs qui l’accompagnent.
 
-[Téléchargez ZinniaShark Note pour Android sur Google Play](https://play.google.com/store/apps/details?id=com.zinniashark.note)
+<a href="https://play.google.com/store/apps/details?id=com.zinniashark.note" data-umami-event="store-click" data-umami-event-store="google-play" data-umami-event-language="fr">Téléchargez ZinniaShark Note pour Android sur Google Play</a>
 
 <figure>
   <img src="/images/android/editor.webp" width="941" height="1672" loading="lazy" decoding="async" alt="Deux écrans Android montrent des documents avec du texte mis en forme, des aperçus vidéo et des commandes audio." />

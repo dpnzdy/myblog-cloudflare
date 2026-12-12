@@ -34,6 +34,6 @@ showApp: true
 
 ## 無料版で最初の文書を作る
 
-**ZinniaShark Note Free**はMicrosoft Storeで入手できます。1文書に追加できるのは、最上位ブロック500個、メディア15件までです。まずは短い文章と写真1枚で試してみましょう。 [Microsoft Storeから無料でダウンロード](https://apps.microsoft.com/detail/9NKD9SB9HXMM) · [アプリ紹介](/ja/app/)
+**ZinniaShark Note Free**はMicrosoft Storeで入手できます。1文書に追加できるのは、最上位ブロック500個、メディア15件までです。まずは短い文章と写真1枚で試してみましょう。 <a href="https://apps.microsoft.com/detail/9NKD9SB9HXMM" data-umami-event="store-click" data-umami-event-store="microsoft-store" data-umami-event-edition="free" data-umami-event-language="ja">Microsoft Storeから無料でダウンロード</a> · [アプリ紹介](/ja/app/)
 
 この記事は、韓国語の原文をもとに編集したものです。 [Naverブログの原文](https://blog.naver.com/woochikim/224504656087)

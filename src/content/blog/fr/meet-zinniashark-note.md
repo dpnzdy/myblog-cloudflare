@@ -34,6 +34,6 @@ Protégez votre journal ou un document de travail confidentiel par un mot de pas
 
 ## Créez gratuitement votre premier document
 
-**ZinniaShark Note Free** est disponible sur le Microsoft Store. Chaque document peut contenir jusqu’à 500 blocs de premier niveau et 15 éléments multimédias. Commencez par une note courte accompagnée d’une photo. [Téléchargement gratuit sur le Microsoft Store](https://apps.microsoft.com/detail/9NKD9SB9HXMM) · [Présentation de l’application](/fr/app/)
+**ZinniaShark Note Free** est disponible sur le Microsoft Store. Chaque document peut contenir jusqu’à 500 blocs de premier niveau et 15 éléments multimédias. Commencez par une note courte accompagnée d’une photo. <a href="https://apps.microsoft.com/detail/9NKD9SB9HXMM" data-umami-event="store-click" data-umami-event-store="microsoft-store" data-umami-event-edition="free" data-umami-event-language="fr">Téléchargement gratuit sur le Microsoft Store</a> · [Présentation de l’application](/fr/app/)
 
 Cet article est une adaptation du billet original en coréen. [Billet original sur Naver Blog](https://blog.naver.com/woochikim/224504656087)
