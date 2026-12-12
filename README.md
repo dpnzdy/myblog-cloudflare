@@ -76,7 +76,7 @@ Google에서 XML 처리 상태를 비교할 때는 같은 대표 URL 목록에�
 
 ## 클릭 측정
 
-Umami에서 공개 블로그 도메인을 등록하고 추적 코드의 `src`와 `data-website-id`를 각각 Cloudflare Pages의 Production 환경 변수 `PUBLIC_UMAMI_SCRIPT_URL`, `PUBLIC_UMAMI_WEBSITE_ID`에 넣으세요. 다시 배포하면 두 값이 설정된 공개 도메인에서 페이지 조회를 수집합니다. 미리보기 배포에서는 스크립트를 불러오지 않습니다.
+Cloudflare Pages의 `main` 배포에서 `myblog-cloudflare.pages.dev`를 운영할 때 Umami Cloud의 EU 리전에 페이지 조회를 수집합니다. 운영 도메인을 이전하거나 Umami 등록을 바꾸면 추적 코드의 `src`와 `data-website-id`를 각각 Production 환경 변수 `PUBLIC_UMAMI_SCRIPT_URL`, `PUBLIC_UMAMI_WEBSITE_ID`로 설정하세요. 수집을 끄려면 두 값을 빈 문자열로 설정한 뒤 다시 배포하세요. 미리보기 배포에서는 스크립트를 불러오지 않습니다.
 
 `app-page-click`은 앱 소개 링크 클릭, `store-click`은 Microsoft Store 또는 Google Play 링크 클릭입니다. `language`로 언어판을, `store`로 스토어를, Microsoft Store 클릭의 `edition`으로 Free와 Pro를 확인할 수 있습니다. 배포 후 글을 열어 페이지 조회를 확인하고, 앱 소개와 두 스토어 링크를 눌러 이벤트가 들어오는지 확인하세요. 설치 수는 스토어 대시보드에서, Google 검색 노출과 클릭은 Search Console에서 확인합니다. [Umami 이벤트 설정](https://docs.umami.is/docs/track-events)
 

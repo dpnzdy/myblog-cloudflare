@@ -11,8 +11,6 @@ const pagesProduction = env.CF_PAGES === '1' && env.CF_PAGES_BRANCH === 'main';
 // A deployment URL may have a hash prefix. Index the stable project hostname.
 const pagesHost = env.CF_PAGES_URL?.match(/^https:\/\/(?:[a-z0-9-]+\.)?([a-z0-9-]+\.pages\.dev)\/?$/i)?.[1];
 const origin = env.SITE_URL || (pagesProduction && pagesHost ? `https://${pagesHost}` : undefined);
-const analyticsUrl = env.PUBLIC_UMAMI_SCRIPT_URL;
-const analyticsId = env.PUBLIC_UMAMI_WEBSITE_ID;
 
 const url = origin ? new URL(origin) : undefined;
 if (url) {
@@ -20,6 +18,12 @@ if (url) {
     throw new Error('SITE_URL must be an HTTPS origin without a path.');
   }
 }
+
+// The public Umami tracking code belongs to this blog's Cloudflare production host.
+const useProductionTracker = pagesProduction && url?.origin === 'https://myblog-cloudflare.pages.dev'
+  && env.PUBLIC_UMAMI_SCRIPT_URL === undefined && env.PUBLIC_UMAMI_WEBSITE_ID === undefined;
+const analyticsUrl = useProductionTracker ? 'https://cloud.umami.is/script.js' : env.PUBLIC_UMAMI_SCRIPT_URL?.trim();
+const analyticsId = useProductionTracker ? '781f3125-83eb-40a7-9c23-ce574d144491' : env.PUBLIC_UMAMI_WEBSITE_ID?.trim();
 
 const verificationDefaults = url?.origin === siteVerification.origin ? siteVerification : {};
 const searchVerification = {
