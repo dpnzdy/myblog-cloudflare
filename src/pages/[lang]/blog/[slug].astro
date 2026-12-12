@@ -43,7 +43,11 @@ const sections = headings.filter(({ depth }) => depth === 2);
         <PostMeta {post} expanded />
       </header>
       <figure class="article-cover">
-        <img class:list={[{ 'article-image-editor': image === 'editor', 'article-image-portrait': cover.height > cover.width }]}
+        <img class:list={[{
+          'article-image-editor': image === 'editor',
+          'article-image-portrait': cover.height > cover.width,
+          'article-image-full': image === 'digital-diary',
+        }]}
           src={cover.path} width={cover.width} height={cover.height} alt={imageAlt} fetchpriority="high" decoding="async" />
         {image === 'editor' && <figcaption>{t.editorLabel}</figcaption>}
       </figure>

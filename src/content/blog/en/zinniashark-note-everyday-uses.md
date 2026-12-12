@@ -7,8 +7,8 @@ description: "Save a travel photo and the sound of waves in one file, then try s
 category: note-workflows
 published: 2026-12-12
 minutes: 3
-image: multimedia
-imageAlt: "Coastal photographs and wired earbuds beside a document"
+image: digital-diary
+imageAlt: "Illustration of a ZinniaShark Note digital diary with written entries, a lake photo, audio and video."
 showApp: true
 ---
 

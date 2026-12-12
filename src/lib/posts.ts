@@ -44,4 +44,5 @@ export const postImages = {
   multimedia: { path: '/images/multimedia.webp', width: 960, height: 640 },
   privacy: { path: '/images/privacy.webp', width: 960, height: 640 },
   android: { path: '/images/android/overview.webp', width: 941, height: 1672 },
+  'digital-diary': { path: '/images/digital-diary.webp', width: 1672, height: 941 },
 };

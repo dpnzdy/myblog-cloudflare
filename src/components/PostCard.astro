@@ -11,7 +11,11 @@ const image = postImages[data.image];
 ---
 <article class="post-card">
   <a class="card-link" href={articlePath(data.lang, data.slug)} aria-labelledby={`title-${data.slug}`}>
-    <img class:list={['card-image', { 'card-image-editor': data.image === 'editor', 'card-image-portrait': image.height > image.width }]}
+    <img class:list={['card-image', {
+      'card-image-editor': data.image === 'editor',
+      'card-image-portrait': image.height > image.width,
+      'card-image-full': data.image === 'digital-diary',
+    }]}
       src={image.path} width={image.width} height={image.height} alt="" loading={eager ? 'eager' : 'lazy'} decoding="async" />
     <div class="card-body">
       <span class="category-label">{categoryName(data.lang, data.category)}</span>

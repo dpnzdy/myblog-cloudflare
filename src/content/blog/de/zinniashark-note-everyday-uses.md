@@ -7,8 +7,8 @@ description: "Speichern Sie ein Reisefoto und Meeresrauschen in einer Datei und 
 category: note-workflows
 published: 2026-12-12
 minutes: 3
-image: multimedia
-imageAlt: "Küstenfotos und kabelgebundene Ohrhörer neben einem Dokument"
+image: digital-diary
+imageAlt: "Ein digitales Tagebuch in ZinniaShark Note mit Text, einem Foto vom See, Audio und Video."
 showApp: true
 ---
 

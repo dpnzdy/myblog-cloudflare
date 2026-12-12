@@ -7,8 +7,8 @@ description: "Réunissez une photo de voyage et le bruit des vagues dans un mêm
 category: note-workflows
 published: 2026-12-12
 minutes: 3
-image: multimedia
-imageAlt: "Des photos du littoral et des écouteurs filaires à côté d’un document"
+image: digital-diary
+imageAlt: "Illustration d’un journal numérique dans ZinniaShark Note avec du texte, une photo de lac, de l’audio et une vidéo."
 showApp: true
 ---
 

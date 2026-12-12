@@ -7,8 +7,8 @@ description: "旅先で撮った写真と波の音をひとつのファイルに
 category: note-workflows
 published: 2026-12-12
 minutes: 3
-image: multimedia
-imageAlt: "書類のそばに海岸の写真と有線イヤホンが置かれている"
+image: digital-diary
+imageAlt: "ZinniaShark Noteのデジタル日記のイメージ。文章、湖の写真、音声、動画がひとつの文書に並んでいます。"
 showApp: true
 ---
 

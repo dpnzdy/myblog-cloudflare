@@ -7,8 +7,8 @@ description: "여행 사진과 파도 소리를 한 파일에 담는 방법을 �
 category: note-workflows
 published: 2026-12-12
 minutes: 3
-image: multimedia
-imageAlt: "해안 사진과 유선 이어폰이 문서 옆에 놓인 모습"
+image: digital-diary
+imageAlt: "ZinniaShark Note의 디지털 일기 예시. 글, 호수 사진, 오디오와 동영상이 한 화면에 담겨 있습니다."
 showApp: true
 ---
 

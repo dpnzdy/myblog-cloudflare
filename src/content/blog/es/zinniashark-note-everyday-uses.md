@@ -7,8 +7,8 @@ description: "Guarda una foto de viaje y el sonido de las olas en un solo archiv
 category: note-workflows
 published: 2026-12-12
 minutes: 3
-image: multimedia
-imageAlt: "Fotos de la costa y auriculares con cable junto a un documento"
+image: digital-diary
+imageAlt: "Ilustración de un diario digital en ZinniaShark Note con texto, una foto de un lago, audio y vídeo."
 showApp: true
 ---
 
